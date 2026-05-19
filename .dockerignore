@@ -1,0 +1,7 @@
+node_modules
+.playwright
+npm-debug.log
+*.md
+.git
+.gitignore
+*.tar.gz
